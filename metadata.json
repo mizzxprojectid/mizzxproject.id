@@ -1,0 +1,6 @@
+{
+  "name": "Mizzx PRIME",
+  "description": "Wireless ADB shell script runner and automated command bridge with secure TLS pairing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
